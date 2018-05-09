@@ -1,0 +1,50 @@
+# Call-in
+https://duraspace.zoom.us/my/fedora
+
+# Attendees 
+* Andrew Hankinson (Bodleian Libraries)* 
+* Simeon Warner (Cornell)
+* Julian Morley (Stanford)
+* Neil Jefferies (Bodleian Libraries)
+* Rosalyn Metz (Emory)
+* Andrew Woods (DuraSpace)
+
+(* indicates the notetaker)
+
+## Regrets
+
+
+# Agenda
+1. Review action items https://github.com/OCFL/spec/issues[GitHub Issues]
+1. Review of https://ocfl.github.io/spec[draft spec]
+1. https://docs.google.com/document/d/1uxY1PXf_wA3dmenMuS7PT3Mt4gA64mYLieH47ObKamk/edit?usp=sharing[Next community call], May 25th @11am ET
+1. Open Repositories prep
+
+# Notes
+
+1. Move to ReSpec
+ * Consideration: desire to have plain-text rendition of spec
+1. Separate into two documents: normative and non-normative?
+ * Main idea is that substantial implementation notes (all non-normative) should be separate from specification (mostly normative)
+1. Avoid the use of the word ‘collection’ in the OCFL Spec -- use ‘storage root’ instead?
+1. Action: Julian and Rosy to review: https://github.com/OCFL/spec/issues/7
+1. Action: All to review GitHub issues #1 - #6
+1. We should be using GitHub transparently
+1. Ask at the next community call what folks want as frequency and focus
+1. Open Repositories discussion
+ * Julian, Andrew H, Rosy, Don Brower, (Neil)
+ * Presentation ideas
+   - Editorial group effort
+   - Community group effort
+   - Use cases: each presenter bring their use case 
+   - Andrew H to give summary
+ * Action: Rosy to schedule meeting of presenters
+1. Simeon will be largely offline until July
+1. Rosy may not be on community call
+
+# Actions
+1. Action: Julian and Rosy to review: https://github.com/OCFL/spec/issues/7
+1. Action: All to review GitHub issues #1 - #6
+1. Action: Rosy to schedule meeting of presenters
+
+

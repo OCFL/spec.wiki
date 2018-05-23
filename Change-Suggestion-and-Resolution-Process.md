@@ -1,6 +1,7 @@
 Editorial collaboration takes place primarily in this repository on GitHub. When changes for revision are submitted, they must adhere to the following criteria:
 
 1. There should be a [Github issue](https://github.com/OCFL/spec/issues) that explains the reason for the change and serves as a platform for discussion. Discussion regarding smaller, primarily word level, changes may take place directly on a pull request in the comments or as line notes.
+1. The Editorial Group will review tickets and talk through them in the bi-weekly meeting.  Tickets will be assigned to individuals in the meeting who will then be responsible for making changes.
 1. The changes must be made in a branch and submitted as a [pull request](https://github.com/OCFL/spec/pulls).
 1. The submitted pull request must reference the associated Github issue.
 1. Changes on the branch should be squashed into one commit, with a reasonable commit message, and one parent commit that is the latest revision. Multiple commits are allowed when they are logical, but this should generally be avoided as it usually indicates that there are too many changes happening on one branch.

@@ -5,7 +5,7 @@ The Oxford Common File Layout (OCFL) initiative is motivated by the need for a p
 * Slack: Self-register at http://slack.fcrepo.org/ (channel #ocfl)
 
 # Meetings
-* Editorial Group
+* [Editorial Group](https://github.com/OCFL/spec/wiki/Editorial-Group-Meetings)
 * Community
 
 # Related Reading

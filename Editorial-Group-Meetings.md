@@ -1,0 +1,14 @@
+The OCFL Editorial Group is responsible for drafting the [OCFL specification](https://ocfl.github.io/spec/) based on [use cases](https://github.com/ocfl/Use-Cases) and community input.
+
+# Members
+* Andrew Hankinson (Bodleian Libraries)
+* Neil Jefferies (Bodleian Libraries)
+* Rosalyn Metz (Emory)
+* Julian Morley (Stanford)
+* Simeon Warner (Cornell)
+* Andrew Woods (DuraSpace)
+
+# Meeting Agendas and Minutes
+* [2018-04-11](https://github.com/OCFL/spec/wiki/2018.04.11-Editors-Meeting)
+* [2018-05-09](https://github.com/OCFL/spec/wiki/2018.05.09-Editors-Meeting)
+* [2018-05-23](https://github.com/OCFL/spec/wiki/2018.05.23-Editors-Meeting)

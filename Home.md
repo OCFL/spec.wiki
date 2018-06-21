@@ -6,7 +6,7 @@ The Oxford Common File Layout (OCFL) initiative is motivated by the need for a p
 
 # Meetings
 * [Editorial Group](https://github.com/OCFL/spec/wiki/Editorial-Group-Meetings)
-* Community
+* [Community](https://github.com/OCFL/spec/wiki/Community-Meetings)
 
 # Related Reading
 1. [Oxford Common File Layout motivation](https://drive.google.com/file/d/0BygNdH2_GEHIRHhTeEdhRUtacXlrR1Z3T2FJVEV0ZXgwYWdF/view?usp=sharing)

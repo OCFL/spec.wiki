@@ -16,3 +16,4 @@ Community meetings take place on the second to last Friday of every month @11am 
 * [2018-03-28](https://docs.google.com/document/d/1UOEdzNqh59SSstWw78HblLQPSfqB_A55ci1tVeZkq1Y/edit?usp=sharing) in-person at Stanford
 * [2018-05-25](http://bit.ly/ocfl-2018-05-notes)
 * [2018-06-22](https://github.com/OCFL/spec/wiki/2018.06.22-Community-Meeting)
+* [2018-07-20](https://github.com/OCFL/spec/wiki/2018.07.20-Community-Meeting)

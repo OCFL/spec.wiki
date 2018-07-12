@@ -3,9 +3,9 @@ The OCFL initiative comes from a broader community need for recommendations and 
 # Call-in Details
 * https://duraspace.zoom.us/j/8128353771
 * or Telephone:
-  * US: +1 646 876 9923  or +1 669 900 6833 
-  * Meeting ID: 935 807 4182
-  * International numbers available: https://zoom.us/u/cex8G1kjQ
+  * US: +1 669 900 6833  or +1 646 876 9923
+  * Meeting ID: 812 835 3771
+  * International numbers available: https://zoom.us/u/MO73B
 
 # Meetings
 Community meetings take place on the second to last Friday of every month @11am ET.

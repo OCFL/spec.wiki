@@ -3,4 +3,6 @@ A collection of editorial rules and decisions regarding the OCFL specification.
   * Use US spelling (see [#52](https://github.com/OCFL/spec/issues/52))
   * Use only the minimal subset of [RFC2119](https://tools.ietf.org/html/rfc2119) language: MAY, MUST, MUST NOT, SHOULD and SHOULD NOT (see [#35](https://github.com/OCFL/spec/issues/35))
   * Capitalization: "OCFL Object" - always capitalize the O of Object, don't use the word object in other contexts except "object store"
-  * JSON terminology for "objects" can be confused with OCFL Objects. Use 'block' instead.
+  * JSON terminology for "objects" can be confused with OCFL Objects. Use 'block' instead, or, if necessary, qualify it with "JSON object".
+  * When linking to terminology, a term should only be linked to its definition at its first occurrence in a section, where the section is scoped to the third level (X.Y.Z).
+  * Terminology links should be upper-cased in the text when being referenced.

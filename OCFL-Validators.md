@@ -12,7 +12,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | Code | Reason | Spec Reference
 | --- | --- | --- |
 | E001 | Missing OCFL Namaste file |
-| E002 | Namaste file name does not match OCFL Version |
+| E002 | Namaste file name does not match Inventory OCFL Version |
 | E003 | Missing inventory.jsonld in object root |
 | E004 | Missing inventory.jsonld digest sidecar file in object root |
 | E007 | Missing version directory for $VERSION |

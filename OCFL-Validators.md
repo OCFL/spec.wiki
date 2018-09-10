@@ -10,8 +10,9 @@ OCFL Team will be responsible for creating and maintaining a validator.
 ## Errors
  - E001: Missing OCFL Namaste file
  - E002: Namaste file name does not match OCFL Version
- - E003: Missing inventory.jsonld in object root
- - E004: Missing inventory.jsonld checksum sidecar file in object root
+ - E003: OCFL Object Conformance Declaration is not zero size
+ - E004: Missing inventory.jsonld in object root
+ - E005: Missing inventory.jsonld checksum sidecar file in object root
 
 ## Warnings
  - W001:

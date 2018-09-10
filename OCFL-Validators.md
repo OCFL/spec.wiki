@@ -8,12 +8,36 @@ OCFL Team will be responsible for creating and maintaining a validator.
  - Validators MUST validate OCFL Storage Roots
 
 ## Errors
- - E001: Missing OCFL Namaste file
- - E002: Namaste file name does not match OCFL Version
- - E003: OCFL Object Conformance Declaration is not zero size
- - E004: Missing inventory.jsonld in object root
- - E005: Missing inventory.jsonld checksum sidecar file in object root
+
+| Code | Reason | Spec Reference
+| --- | --- | --- |
+| E001 | Missing OCFL Namaste file |
+| E002 | Namaste file name does not match OCFL Version |
+| E003 | Missing inventory.jsonld in object root |
+| E004 | Missing inventory.jsonld digest sidecar file in object root |
+| E007 | Missing version directory for $VERSION |
+| E008 | Missing entry in inventory for $VERSION directory |
+| E009 | Digest sidecar $FILE algorithm does not match $DIGEST |
+| E010 | Inventory $FILE is not valid JSON-LD |
+| E011 | Inventory $FILE does not validate against OCFL inventory schema |
+| E012 | Digest for $FILE does not match contents |
+| E013 | $FILE in manifest does not exist |
+| E014 | Digest in $VERSION state does not exist in inventory manifest |
+| E015 | Missing 'id' for OCFL Inventory $FILE |
+| E016 | Missing '@context' for OCFL Inventory $FILE |
+| E017 | Missing 'manifest' for OCFL Inventory $FILE |
+| E018 | Missing 'versions' for OCFL Inventory $FILE |
+| E019 | Missing 'message' in $VERSION for OCFL Inventory $FILE |
+| E020 | Missing 'client' in $VERSION for OCFL Inventory $FILE |
+| E021 | Missing 'user' in $VERSION for OCFL Inventory $FILE |
+| E022 | Missing 'created' in $VERSION for OCFL Inventory $FILE |
+| E024 | Missing 'type' in $VERSION for OCFL Inventory $FILE |
+| E025 | Missing 'head' for OCFL Inventory $FILE |
+| E026 |  |
 
 ## Warnings
- - W001:
- - W002:
+
+| Code | Reason | Spec Reference
+| --- | --- | --- |
+| W005 | Missing inventory.jsonld in $VERSION directory |
+| W006 | Missing inventory.jsonld digest sidecar file in $VERSION directory |

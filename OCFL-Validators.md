@@ -33,7 +33,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E022 | Missing 'created' in $VERSION for OCFL Inventory $FILE |
 | E024 | Missing 'type' in $VERSION for OCFL Inventory $FILE |
 | E025 | Missing 'head' for OCFL Inventory $FILE |
-| E026 |  |
+| E026 | Missing OCFL Storage Root Namaste File |
 
 ## Warnings
 
@@ -41,3 +41,4 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | --- | --- | --- |
 | W005 | Missing inventory.jsonld in $VERSION directory |
 | W006 | Missing inventory.jsonld digest sidecar file in $VERSION directory |
+| W007 | Storage Root should have a copy of the OCFL Specification |

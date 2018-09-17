@@ -15,6 +15,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E002 | Namaste file name does not match Inventory OCFL Version |
 | E003 | Missing inventory.jsonld in object root |
 | E004 | Missing inventory.jsonld digest sidecar file in object root |
+| E005 | Version directory name is not an integer or does not start with a leading zero. |
 | E007 | Missing version directory for $VERSION |
 | E008 | Missing entry in inventory for $VERSION directory |
 | E009 | Digest sidecar $FILE algorithm does not match $DIGEST |

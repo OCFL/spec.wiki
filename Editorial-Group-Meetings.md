@@ -16,3 +16,6 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 * [2018-07-11](https://github.com/OCFL/spec/wiki/2018.07.11-Editors-Meeting)
 * [2018-07-18](https://github.com/OCFL/spec/wiki/2018.07.18-Editors-Meeting)
 * [2018-08-01](https://github.com/OCFL/spec/wiki/2018.08.01-Editors-Meeting)
+* [2018-08-15](https://github.com/OCFL/spec/wiki/2018.08.15-Editors-Meeting)
+* [2018-09-05](https://github.com/OCFL/spec/wiki/2018.09-Face-to-Face-Editors-Meeting)
+* [2018-09-19](https://github.com/OCFL/spec/wiki/2018.09.19-Editors-Meeting)

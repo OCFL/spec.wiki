@@ -1,12 +1,12 @@
 # 2018
 
 ## Alpha
-   * October community call we will release (OCFL Editors and PASIG Discuss)
-   * Review feedback in the November community call
-   * Then determine release date based on the amount of feedback
+   * Release alpha at [October 10 community call](https://github.com/OCFL/spec/wiki/2018.10.10-Community-Meeting) (OCFL Editors and PASIG Discuss)
+   * Review feedback in the November 14 community call
+   * Determine beta release date based on the type and amount of feedback
 ## Beta
    * Experimental validation tool
-   * Determine who else to push this out to
+   * Determine what other groups communities to seek input from
 
 # 2019
 

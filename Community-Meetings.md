@@ -18,3 +18,4 @@ Community meetings take place on the second Wednesday of every month @11am ET.
 * [2018-06-22](https://github.com/OCFL/spec/wiki/2018.06.22-Community-Meeting)
 * [2018-07-20](https://github.com/OCFL/spec/wiki/2018.07.20-Community-Meeting)
 * [2018-09-12](https://github.com/OCFL/spec/wiki/2018.09.12-Community-Meeting)
+* [2018-10-10](https://github.com/OCFL/spec/wiki/2018.10.10-Community-Meeting)

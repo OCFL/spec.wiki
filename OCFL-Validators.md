@@ -13,8 +13,8 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | --- | --- | --- |
 | E001 | Missing OCFL Namaste file |
 | E002 | Namaste file name does not match Inventory OCFL Version |
-| E003 | Missing inventory.jsonld in object root |
-| E004 | Missing inventory.jsonld digest sidecar file in object root |
+| E003 | Missing inventory.json in object root |
+| E004 | Missing inventory.json digest sidecar file in object root |
 | E005 | Version directory name is not an integer or does not start with a leading zero. |
 | E007 | Missing version directory for $VERSION |
 | E008 | Missing entry in inventory for $VERSION directory |
@@ -25,7 +25,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E013 | $FILE in manifest does not exist |
 | E014 | Digest in $VERSION state does not exist in inventory manifest |
 | E015 | Missing 'id' for OCFL Inventory $FILE |
-| E016 | Missing '@context' for OCFL Inventory $FILE |
+| E016 | |
 | E017 | Missing 'manifest' for OCFL Inventory $FILE |
 | E018 | Missing 'versions' for OCFL Inventory $FILE |
 | E019 | Missing 'message' in $VERSION for OCFL Inventory $FILE |
@@ -40,6 +40,6 @@ OCFL Team will be responsible for creating and maintaining a validator.
 
 | Code | Reason | Spec Reference
 | --- | --- | --- |
-| W005 | Missing inventory.jsonld in $VERSION directory |
-| W006 | Missing inventory.jsonld digest sidecar file in $VERSION directory |
+| W005 | Missing inventory.json in $VERSION directory |
+| W006 | Missing inventory.json digest sidecar file in $VERSION directory |
 | W007 | Storage Root should have a copy of the OCFL Specification |

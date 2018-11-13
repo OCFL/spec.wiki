@@ -10,12 +10,13 @@ The OCFL initiative comes from a broader community need for recommendations and 
 # Meetings
 Community meetings take place on the second Wednesday of every month @11am ET.
 
-* [2017-12-01](http://mail.asis.org/pipermail/pasig-discuss/2017-December/000666.html)
-* [2018-01-19](http://mail.asis.org/pipermail/pasig-discuss/2018-January/000704.html)
-* [2018-03-09](http://mail.asis.org/pipermail/pasig-discuss/2018-March/000736.html)
-* [2018-03-28](https://docs.google.com/document/d/1UOEdzNqh59SSstWw78HblLQPSfqB_A55ci1tVeZkq1Y/edit?usp=sharing) in-person at Stanford
-* [2018-05-25](http://bit.ly/ocfl-2018-05-notes)
-* [2018-06-22](https://github.com/OCFL/spec/wiki/2018.06.22-Community-Meeting)
-* [2018-07-20](https://github.com/OCFL/spec/wiki/2018.07.20-Community-Meeting)
-* [2018-09-12](https://github.com/OCFL/spec/wiki/2018.09.12-Community-Meeting)
+* [2018-11-14](https://github.com/OCFL/spec/wiki/2018.11.14-Community-Meeting)
 * [2018-10-10](https://github.com/OCFL/spec/wiki/2018.10.10-Community-Meeting)
+* [2018-09-12](https://github.com/OCFL/spec/wiki/2018.09.12-Community-Meeting)
+* [2018-07-20](https://github.com/OCFL/spec/wiki/2018.07.20-Community-Meeting)
+* [2018-06-22](https://github.com/OCFL/spec/wiki/2018.06.22-Community-Meeting)
+* [2018-05-25](http://bit.ly/ocfl-2018-05-notes)
+* [2018-03-28](https://docs.google.com/document/d/1UOEdzNqh59SSstWw78HblLQPSfqB_A55ci1tVeZkq1Y/edit?usp=sharing) in-person at Stanford
+* [2018-03-09](http://mail.asis.org/pipermail/pasig-discuss/2018-March/000736.html)
+* [2018-01-19](http://mail.asis.org/pipermail/pasig-discuss/2018-January/000704.html)
+* [2017-12-01](http://mail.asis.org/pipermail/pasig-discuss/2017-December/000666.html)

@@ -5,7 +5,7 @@
    * Review feedback in the November 14 community call
    * Determine beta release date based on the type and amount of feedback
 ## Beta
-   * Experimental validation tool
+   * Experimental [validation tool](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py)
    * Determine what other groups communities to seek input from
 
 # 2019

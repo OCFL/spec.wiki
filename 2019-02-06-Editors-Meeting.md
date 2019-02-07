@@ -19,10 +19,11 @@ https://duraspace.zoom.us/my/fedora
 
 # Notes
 1. OAIS-IF effort: still trying to wrap our head around the effort; perhaps an email to them to point them to our spec; no reservations about reaching out.
-1. Community meeting: discussion on client; Andrew H. working on client; what institutions are implementing; Fedora development ontop of OCFL
-1. [PR296](https://github.com/OCFL/spec/pull/296): Andrew H. to look at.; should we be including reasoning in the spec
+1. Community meeting: discussion on client; Andrew H. working on client; what institutions are implementing; Fedora development on top of OCFL
+1. [PR296](https://github.com/OCFL/spec/pull/296): Andrew H. to look at.; should we be including reasoning in the spec; take Simeon's requested language change "multiple implementations are available"
+1. 
 
 # Actions
 
-  - [ ] Rosalyn: send email asking how they think OCFL might fit into this OAIS-IF
+  - [ ] Rosalyn: send email asking how they think OCFL might fit into this OAIS-IF, will cc everyone
   - [ ] ...

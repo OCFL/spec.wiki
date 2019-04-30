@@ -4,11 +4,12 @@
    * Release alpha at [October 10 community call](https://github.com/OCFL/spec/wiki/2018.10.10-Community-Meeting) (OCFL Editors and PASIG Discuss)
    * Review feedback in the November 14 community call
    * Determine beta release date based on the type and amount of feedback
+
+# 2019
+
 ## Beta
    * Experimental [validation tool](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py)
    * Determine what other groups communities to seek input from
-
-# 2019
 
 ## Release 1.0
    * One production-ready validator

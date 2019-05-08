@@ -9,7 +9,7 @@
 
 ## Beta
    * Experimental [validation tool](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py)
-   * Determine what other groups communities to seek input from
+   * Determine other groups /communities from which to seek input
 
 ## Release 1.0
    * One production-ready validator

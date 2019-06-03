@@ -14,4 +14,4 @@
 ## Release 1.0
    * One production-ready validator
    * Test suite and fixture objects
-   * Two institutions committed to backing the initiative (should define that)
+   * Two institutions committed to backing the initiative

@@ -3,18 +3,21 @@
 
 # Content Updates
 1. Copy "draft" into new "version named" directory
+   - Replace "respec-w3c-common.js" with "respec-ocfl.js"
+   - Add directory "css-js" from previous version
 1. Update "version/spec/index.html"
    - new "title"
-   - new "meta:content"
-   - "respecConfig:publishedDate" = whatever it is
+   - new "meta:content"../respec-ocfl.js"
+   - change "script" to = 
+   - "respecConfig:publishDate" = whatever it is
    - "respecConfig:specStatus" = "ocfl-cr"
-   - new "Previous version"
+   - new "Previous version" ('value' and 'href')
 1. Update "version/implementation-notes/index.html"
    - new "title"
    - new "meta:content"
-   - "respecConfig:publishedDate" = whatever it is
+   - "respecConfig:publishDate" = whatever it is
    - "respecConfig:specStatus" = "ocfl-cr"
-   - new "Previous version"
+   - new "Previous version" ('value' and 'href')
 1. Update README.md
    - "This version"
    - "Latest stable version" = N/A until 1.0

@@ -23,6 +23,10 @@
    - "Latest stable version" = N/A until 1.0
 1. Update "index.md" to include links to latest release
 1. Commit in Github with message: "Create [Alpha|Beta|None] X.Y release"
+   - Via pull-request
+1. Once pull-request is merged:
+   - tag release as 'x.y'
+   - create GitHub release page
 
 # Emails
 1. Post message to following lists

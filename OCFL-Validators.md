@@ -2,12 +2,12 @@ OCFL Team will be responsible for creating and maintaining a validator.
 
 ## Requirements
 
- - Levels of validation: ERROR, WARNING, INFO
+ - Levels of validation: ERROR, WARNING, INFO. The ERROR level corresponds with MUST in the specification, the WARNING level corresponds with SHOULD in the specification, and the INFO level is validator implementation specific.
  - OCFL Spec should define error codes to which validators MUST refer; these error codes will refer to sections in the OCFL Spec.
  - Validators MUST validate OCFL Objects
  - Validators MUST validate OCFL Storage Roots
 
-## Errors
+## Errors (corresponding with MUST in specification)
 
 | Code | Reason | Spec Reference
 | --- | --- | --- |
@@ -40,7 +40,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 |  | Missing 'head' for OCFL Inventory $FILE |
 |  | Missing OCFL Storage Root Namaste File |
 
-## Warnings
+## Warnings  (corresponding with SHOULD in specification)
 
 | Code | Reason | Spec Reference
 | --- | --- | --- |

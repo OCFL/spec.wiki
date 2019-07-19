@@ -29,14 +29,8 @@ Present:
 # Notes
 
 ## Action Items
-    - [x] Andrew: add a [roadmap](https://github.com/OCFL/spec/wiki/Roadmap) page to the wiki
-    - [ ] Rosy: create proposal for CNI (plus Julian and Andrew W.)
-    - [ ] Neil: copy Rosy's proposal for JISC
-    - [ ] Neil: lightning talk at PASIG
-    - [ ] Simeon: propose workshop for OR2019
-    - [x] Simeon: will move the current data into a draft directory and create a new index.html page.
-    - [ ] Julian: put in nomination for digital preservation awards
-    - [ ] Rosy: identify a journal to publish a paper about the spec
+
+- [ ] Person: action item
 
 ## Next Steps
 

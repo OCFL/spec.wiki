@@ -21,7 +21,7 @@ The Oxford Common File Layout (OCFL) initiative is motivated by the need for a p
 1. [CDL ReDD](https://confluence.ucop.edu/display/Curation/ReDD)
 1. [Using Moab versioning system for Chronopolis](https://docs.google.com/document/d/14p3EMRHjoo_osOCRgwaIGCoACUr1yoZmSbJ0fXwGWAk/edit?usp=sharing)
 1. [UNT Libraries OAIS Information Package Specification](https://digital.library.unt.edu/ark:/67531/metadc1040551/m2/1/high_res_d/Appendix_M_UNT_Libraries_OAIS_Information_Package_Specification.pdf)
-1. [RDFDatabank](https://github.com/dataflow/RDFDatabank) (What Oxford did 5-6+ years ago!)
+1. [RDFDatabank](https://github.com/dataflow/RDFDatabank) (What Oxford did 9+ years ago!)
 1. [Notre Dame adaptation of Moab to immutable bag files](https://github.com/ndlib/bendo/blob/master/architecture/bundle.md)
 1. [Experiences with S3-like object store](http://mail.asis.org/pipermail/pasig-discuss/2017-November/thread.html)
 1. [Preservation Storage Criteria Document](https://docs.google.com/document/d/1CEkcWskAbph0gQ4ATK_SWYw-6-8zBxnGFfqZiwtfpEI/edit) 

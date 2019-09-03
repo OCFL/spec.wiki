@@ -10,7 +10,7 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 
 # Meeting Agendas and Minutes
 * [2019-10-02](https://github.com/OCFL/spec/wiki/2019.10.02-Editors-Meeting---Face-2-Face-at-Stanford) (Face to face Stanford)
-* [2019-09-03]https://github.com/OCFL/spec/wiki/2019.09.03-Editors-Meeting)
+* [2019-09-03](https://github.com/OCFL/spec/wiki/2019.09.03-Editors-Meeting)
 * [2019-08-20](https://github.com/OCFL/spec/wiki/2019.08.20-Editors-Meeting)
 * [2019-08-06](https://github.com/OCFL/spec/wiki/2019.08.06-Editors-Meeting)
 * [2019-07-16](https://github.com/OCFL/spec/wiki/2019.07.16-Editors-Meeting)

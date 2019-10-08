@@ -28,7 +28,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E0XX | Backslash used as path separator in $INVENTORY |
 | E0XX | Missing version directory for $VERSION |
 | E0XX | Missing entry in inventory for $VERSION directory |
-| E0XX | Inventory $INVENTORY is not valid JSON |
+| E0XX | Inventory $INVENTORY is not well-formed JSON |
 | E0XX | $FILE in manifest does not exist |
 | E0XX | Digest for $FILE does not match contents |
 | E0XX | Digest in $VERSION state does not exist in inventory manifest |

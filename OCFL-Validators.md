@@ -13,32 +13,39 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | --- | --- | --- |
 | E001 | Missing OCFL NamAsTe file |
 | E002 | NamAsTe file name does not match Inventory OCFL Version |
-| E003 | NamAsTe file contents do no match file name |
+| E003 | NamAsTe file contents do not match file name |
 | E004 | Version directories are not sequentially named |
 | E005 | Version directory $DIR is not an integer or does not start with a leading zero. |
-| E007 | Missing version directory for $VERSION |
-| E008 | Missing entry in inventory for $VERSION directory |
-| E009 | Version directory $DIR does not have a content sub-directory and files are present |
-| E010 | Invalid content in version directory $DIR |
-| E011 | A file in $DIR is not referenced in the manifest section of the inventory |
-| E012 | Empty directory $PATH is not allowed in version directory $DIR |
-| E013 | Digest algorithm $DIGEST is not one of the allowed values |
-|  | Inventory $FILE is not valid JSON |
-|  | Inventory $FILE does not validate against OCFL inventory schema |
-|  | Digest for $FILE does not match contents |
-|  | $FILE in manifest does not exist |
-|  | Digest in $VERSION state does not exist in inventory manifest |
-|  | Missing 'id' for OCFL Inventory $FILE |
-|  | |
-|  | Missing 'manifest' for OCFL Inventory $FILE |
-|  | Missing 'versions' for OCFL Inventory $FILE |
-|  | Missing 'message' in $VERSION for OCFL Inventory $FILE |
-|  | Missing 'client' in $VERSION for OCFL Inventory $FILE |
-|  | Missing 'user' in $VERSION for OCFL Inventory $FILE |
-|  | Missing 'created' in $VERSION for OCFL Inventory $FILE |
-|  | Missing 'type' in $VERSION for OCFL Inventory $FILE |
-|  | Missing 'head' for OCFL Inventory $FILE |
-|  | Missing OCFL Storage Root Namaste File |
+| E006 | Version directory does not contain a `content` directory, and no alternative is supplied in the inventory. |
+| E0XX | Content directory value contains a forward slash |
+| E0XX | Version directory $DIR contains files other than an inventory and inventory digest |
+| E0XX | Content directory value changes across inventory files |
+| E0XX | File $FILE in directory $DIR does not have an entry in the inventory manifest |
+| E0XX | Empty directory in $DIR |
+| E0XX | Digest algorithm is not one of the allowed values (sha512 or sha256) |
+| E0XX | Backslash used as path separator |
+| E0XX | Missing version directory for $VERSION |
+| E0XX | Missing entry in inventory for $VERSION directory |
+| E0XX | Version directory $DIR does not have a content sub-directory and files are present |
+| E0XX | Inventory $FILE is not valid JSON |
+| E0XX | Digest for $FILE does not match contents |
+| E0XX | $FILE in manifest does not exist |
+| E0XX | Digest in $VERSION state does not exist in inventory manifest |
+| E0XX | Missing 'id' for OCFL Inventory $FILE |
+| E0XX | Missing 'manifest' for OCFL Inventory $FILE |
+| E0XX | Missing 'versions' for OCFL Inventory $FILE |
+| E0XX | Missing 'message' in $VERSION for OCFL Inventory $FILE |
+| E0XX | Missing 'client' in $VERSION for OCFL Inventory $FILE |
+| E0XX | Missing 'user' in $VERSION for OCFL Inventory $FILE |
+| E0XX | Missing 'created' in $VERSION for OCFL Inventory $FILE |
+| E0XX | Missing 'head' for OCFL Inventory $FILE |
+| E0XX | Missing 'type' for OCFL Inventory $FILE |
+| E0XX | Inventory sidecar $FILE does not match the digest algorithm |
+| E0XX | Malformed inventory sidecar $FILE |
+| E0XX | Inventory sidecar digest $FILE does not match inventory.json |
+| E0XX | Empty directory $DIR within OCFL Storage Root |
+| E0XX | Directory $DIR is not an OCFL Object or intermediate directory |
+| E0XX | Missing OCFL Storage Root Namaste File |
 
 ## Warnings  (corresponding with SHOULD in specification)
 

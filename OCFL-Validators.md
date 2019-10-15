@@ -29,14 +29,16 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E0XX | Digest algorithm is not one of the allowed values (sha512 or sha256) |/
 | E0XX | Fixity algorithm is not one of the allowed values (controlled or extension) |/
 | E0XX | Fixity algorithm not base16 encoded |/
-| E0XX | Missing inventory.json file |/
-| E0XX | Inventory sidecar $FILE extension does not match the digest algorithm |
-| E0XX | Malformed inventory sidecar $FILE |
-| E0XX | Inventory sidecar digest does not match $INVENTORY |
+| E0XX | Missing inventory.json $File |/
+| E0XX | Missing inventory sidecar $FILE |/
+| E0XX | Inventory sidecar $FILE extension does not match the digest algorithm |/
+| E0XX | Malformed inventory sidecar $FILE |/
+| E0XX | Inventory sidecar digest does not match $INVENTORY |/
 | E0XX | Backslash used as path separator in $INVENTORY |/
 | E0XX | Missing version directory for $VERSION |/
-| E0XX | Missing entry in inventory for $VERSION directory |
+| E0XX | Missing entry in inventory for $VERSION directory |/
 | E0XX | Inventory $INVENTORY is not well-formed JSON |/
+| E0XX | Inventory $INVENTORY exists in highest $VERSION directory but does not match $INVENTORY in Object Root |/
 | E0XX | $FILE in manifest does not exist |
 | E0XX | Digest for $FILE does not match contents |
 | E0XX | Digest in $VERSION state does not exist in inventory manifest |/
@@ -55,11 +57,18 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E0XX | 'digestAlgorithm' in OCFL Inventory $FILE contains value other than sha512 and sha256 |/
 | E0XX | 'head' in OCFL Inventory $FILE contains value other than the highest version |/
 | E0XX | Content path in 'manifest' block OCFL Inventory $FILE not relative to the OCFL Object Root |/
+| E0XX | 'fixity' block OCFL Inventory $FILE exists, but not one of the allowed values (controlled or extension) |/
+| E0XX | 'fixity' block OCFL Inventory $FILE exists, but with invalid structure |/
 | E0XX | Content directory value contains a forward slash in $INVENTORY |
+| E0XX | Symbolic link used |/
 | | Storage Roots |
-| E0XX | Empty directory $DIR within OCFL Storage Root |
-| E0XX | Directory $DIR is not an OCFL Object or intermediate directory |
-| E0XX | Missing OCFL Storage Root Namaste File |
+| E0XX | Empty directory $DIR within OCFL Storage Root |/
+| E0XX | Directory $DIR is not an OCFL Object or intermediate directory |/
+| E0XX | Missing OCFL Storage Root Namaste File |/
+| E0XX | OCFL Storage Root Namaste File contains invalid content |/
+| E0XX | 'ocfl_layout.json' exists, but missing 'key' |/
+| E0XX | 'ocfl_layout.json' exists, but missing 'description' |/
+| E0XX | 'ocfl_layout.json' exists, but with value 'key' not found in "extensions" |/
 
 ## Warnings  (corresponding with SHOULD in specification)
 

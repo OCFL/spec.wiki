@@ -24,28 +24,37 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E0XX | Version directory $DIR does not match value supplied in the inventory. |/
 | E0XX | Version directory $DIR contains files other than an inventory and inventory digest |/
 | E0XX | Content directory value changes across inventory files |/
-| E0XX | File $FILE in directory $DIR does not have an entry in the manifest for $INVENTORY |
+| E0XX | File $FILE in directory $DIR does not have an entry in the manifest for $INVENTORY |/
 | E0XX | Empty directory in version directory $DIR |/
-| E0XX | Digest algorithm is not one of the allowed values (sha512 or sha256) |
+| E0XX | Digest algorithm is not one of the allowed values (sha512 or sha256) |/
+| E0XX | Fixity algorithm is not one of the allowed values (controlled or extension) |/
+| E0XX | Fixity algorithm not base16 encoded |/
+| E0XX | Missing inventory.json file |/
 | E0XX | Inventory sidecar $FILE extension does not match the digest algorithm |
 | E0XX | Malformed inventory sidecar $FILE |
 | E0XX | Inventory sidecar digest does not match $INVENTORY |
-| E0XX | Backslash used as path separator in $INVENTORY |
-| E0XX | Missing version directory for $VERSION |
+| E0XX | Backslash used as path separator in $INVENTORY |/
+| E0XX | Missing version directory for $VERSION |/
 | E0XX | Missing entry in inventory for $VERSION directory |
-| E0XX | Inventory $INVENTORY is not well-formed JSON |
+| E0XX | Inventory $INVENTORY is not well-formed JSON |/
 | E0XX | $FILE in manifest does not exist |
 | E0XX | Digest for $FILE does not match contents |
-| E0XX | Digest in $VERSION state does not exist in inventory manifest |
-| E0XX | Missing 'id' for OCFL Inventory $FILE |
-| E0XX | Missing 'manifest' for OCFL Inventory $FILE |
-| E0XX | Missing 'versions' for OCFL Inventory $FILE |
-| E0XX | Missing 'message' in $VERSION for OCFL Inventory $FILE |
-| E0XX | Missing 'client' in $VERSION for OCFL Inventory $FILE |
-| E0XX | Missing 'user' in $VERSION for OCFL Inventory $FILE |
-| E0XX | Missing 'created' in $VERSION for OCFL Inventory $FILE |
-| E0XX | Missing 'head' for OCFL Inventory $FILE |
-| E0XX | Missing 'type' for OCFL Inventory $FILE |
+| E0XX | Digest in $VERSION state does not exist in inventory manifest |/
+| E0XX | Missing 'id' for OCFL Inventory $FILE |/
+| E0XX | Missing 'manifest' for OCFL Inventory $FILE |/
+| E0XX | Missing 'versions' for OCFL Inventory $FILE |/
+| E0XX | Missing 'message' in $VERSION for OCFL Inventory $FILE (should) |/
+| E0XX | Missing 'client' in $VERSION for OCFL Inventory $FILE | awoods: where is this in the spec?
+| E0XX | Missing 'user' in $VERSION for OCFL Inventory $FILE (should) |/
+| E0XX | Missing 'created' in $VERSION for OCFL Inventory $FILE |/
+| E0XX | Missing 'digestAlgorithm' for OCFL Inventory $FILE |/
+| E0XX | Missing 'head' for OCFL Inventory $FILE |/
+| E0XX | Missing 'type' for OCFL Inventory $FILE |/
+| E0XX | 'id' in OCFL Inventory $FILE not unique |/
+| E0XX | 'type' in OCFL Inventory $FILE contains value other than 'https://ocfl.io/1.0/spec/#inventory' |/
+| E0XX | 'digestAlgorithm' in OCFL Inventory $FILE contains value other than sha512 and sha256 |/
+| E0XX | 'head' in OCFL Inventory $FILE contains value other than the highest version |/
+| E0XX | Content path in 'manifest' block OCFL Inventory $FILE not relative to the OCFL Object Root |/
 | E0XX | Content directory value contains a forward slash in $INVENTORY |
 | | Storage Roots |
 | E0XX | Empty directory $DIR within OCFL Storage Root |

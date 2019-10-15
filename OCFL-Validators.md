@@ -32,7 +32,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E0XX | Missing inventory.json $File |/
 | E0XX | Missing inventory sidecar $FILE |/
 | E0XX | Inventory sidecar $FILE extension does not match the digest algorithm |/
-| E0XX | Malformed inventory sidecar $FILE |/
+| E0XX | Malformed inventory sidecar $FILE | /
 | E0XX | Inventory sidecar digest does not match $INVENTORY |/
 | E0XX | Backslash used as path separator in $INVENTORY |/
 | E0XX | Missing version directory for $VERSION |/

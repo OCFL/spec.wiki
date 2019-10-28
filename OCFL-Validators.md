@@ -15,14 +15,20 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E001 | Missing OCFL Object NamAsTe file |/
 | E002 | OCFL Object NamAsTe file name does not match Inventory OCFL Version | awoods: where is this in the spec?
 | E003 | OCFL Object NamAsTe file contents do not match file name |/
-| E004 | Version directories are not sequentially named |/
+| E004 | Version directories are not sequentially named | 3.1
 | E0XX | Version directories are do not start with '1' |/
 | E005 | Version directory $DIR is not an integer or does not start with a leading zero. |/
 | E0XX | Version directories starting with a leading zero are not all the same length. |/
 | E0XX | Version directories do not use the same naming convention: non-padded or zero-padded. |/
 | E006 | Version directory $DIR does not contain a `content` directory, and no alternative is supplied in the inventory. |/
 | E0XX | Version directory $DIR does not match value supplied in the inventory. |/
-| E0XX | Version directory $DIR contains files other than an inventory and inventory digest |/
+| E010 | Version directory $DIR contains directories other than designated `content` directory | 3.1
+| E011 | Version directory $DIR contains files other than an inventory and inventory digest |3.1
+| E012 | Version directory $DIR does not contain the `content` directory specified in the inventory |3.1
+| E013 | Expected version directory $DIR missing from directory list $DIRS |3.1
+| E100 | OCFL Object root contains noncompliant directories: $DIRECTORIES | 3.1
+| E101 | OCFL Object root contains noncompliant files: $FILES | 3.1
+| E102 | OCFL Object root does not contain required file: $FILE | 3.1
 | E0XX | Content directory value changes across inventory files |/
 | E0XX | File $FILE in directory $DIR does not have an entry in the manifest for $INVENTORY |/
 | E0XX | Empty directory in version directory $DIR |/

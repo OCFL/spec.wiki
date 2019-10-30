@@ -75,6 +75,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E0XX | 'ocfl_layout.json' exists, but missing 'key' |/
 | E0XX | 'ocfl_layout.json' exists, but missing 'description' |/
 | E0XX | 'ocfl_layout.json' exists, but with value 'key' not found in "extensions" |/
+| E911 | An unknown error has occurred. |/
 
 ## Warnings  (corresponding with SHOULD in specification)
 

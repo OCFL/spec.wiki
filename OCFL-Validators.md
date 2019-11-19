@@ -13,8 +13,8 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | --- | --- | --- |
 | E0XX | OCFL Object Root must contain only specified files/directories |/
 | E001 | Missing OCFL Object NamAsTe file |/
-| E002 | OCFL Object NamAsTe file name does not match Inventory OCFL Version | awoods: where is this in the spec?
-| E003 | OCFL Object NamAsTe file contents do not match file name |/
+| E002 | OCFL Object NamAsTe file name does not match Inventory OCFL Version | [3.2](https://ocfl.io/draft/spec/#object-conformance-declaration) 
+| E003 | OCFL Object NamAsTe file contents do not match file name | [3.2](https://ocfl.io/draft/spec/#object-conformance-declaration)
 | E004 | Version directories are not sequentially named | 3.1
 | E0XX | Version directories are do not start with '1' |/
 | E005 | Version directory $DIR is not an integer or does not start with a leading zero. |/

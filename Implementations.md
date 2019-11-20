@@ -10,3 +10,8 @@
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morely)
    - [validator](https://github.com/OCFL/validator) (Go, Andrew Hankinson)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)
+
+# Other Implementation Activities 
+
+   - [KA3](https://www.iais.fraunhofer.de/de/forschung/bereiche/multimedia-pattern-recognition/forschungsprojekte/KA3.html) Audio-Visual Archive hosted at University of Cologne
+   - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney

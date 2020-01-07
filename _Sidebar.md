@@ -10,6 +10,6 @@ Reference
 1. [Roadmap](https://github.com/OCFL/spec/wiki/Roadmap)
 1. [Change Process](https://github.com/OCFL/spec/wiki/Change-Suggestion-and-Resolution-Process)
 1. [Style Guide](https://github.com/OCFL/spec/wiki/OCFL-Specification-Style-Guide)
-1. [Validators](https://github.com/OCFL/spec/wiki/OCFL-Validator-Codes)
+1. [Validator Codes](https://github.com/OCFL/spec/wiki/OCFL-Validator-Codes)
 1. [Implementations](https://github.com/OCFL/spec/wiki/Implementations)
 1. [Abstract Client API](https://github.com/OCFL/spec/wiki/OCFL-Abstract-Client-API)

@@ -4,6 +4,7 @@
    - [OCFL library for Go](https://github.com/srerickson/floc) (Go, Seth Erickson)
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
    - [OCFL-Java](https://github.com/UW-Madison-Library/ocfl-java) (Peter Winckles)
+   - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
 
 # Validators
 

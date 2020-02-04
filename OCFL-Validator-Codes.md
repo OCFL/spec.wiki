@@ -11,7 +11,6 @@ OCFL Team will be responsible for creating and maintaining a validator.
 
 | Code | Reason | Spec Reference
 | --- | --- | --- |
-| E0XX | OCFL Object Root must contain only specified files/directories |/
 | E001 | Missing OCFL Object NamAsTe file |/
 | E002 | OCFL Object NamAsTe file name does not match Inventory OCFL Version | [3.2](https://ocfl.io/draft/spec/#object-conformance-declaration) 
 | E003 | OCFL Object NamAsTe file contents do not match file name | [3.2](https://ocfl.io/draft/spec/#object-conformance-declaration)
@@ -75,6 +74,7 @@ OCFL Team will be responsible for creating and maintaining a validator.
 | E107 | 'ocfl_layout.json' exists, but missing 'key' |/
 | E108 | 'ocfl_layout.json' exists, but missing 'description' |/
 | E109 | 'ocfl_layout.json' exists, but with value 'key' not found in "extensions" |/
+| E110 | OCFL Object Root must contain only specified files/directories |/
 | E911 | An unknown error has occurred. |/
 
 ## Warnings  (corresponding with SHOULD in specification)

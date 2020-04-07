@@ -10,6 +10,7 @@ The OCFL initiative comes from a broader community need for recommendations and 
 # Meetings
 Community meetings take place on the second Wednesday of every month @11am ET.
 
+* [2020-04-08](https://github.com/OCFL/spec/wiki/2020.04.08-Community-Meeting)
 * [2020-03-11](https://github.com/OCFL/spec/wiki/2020.03.11-Community-Meeting)
 * [2020-02-12](https://github.com/OCFL/spec/wiki/2020.02.12-Community-Meeting)
 * [2020-01-08](https://github.com/OCFL/spec/wiki/2020.01.08-Community-Meeting)

@@ -13,7 +13,7 @@
 
 ## Release 1.0
 In addition to resolving issues / comments raised through community review, we are prescribing the following requirements be met before releasing 1.0:
-   - [ ] One version 1.0 validator
+   - [ ] Version 1.0 validator
    - [ ] Test suite
    - [ ] Fixture objects
    - [X] Two institutions committed to backing the initiative

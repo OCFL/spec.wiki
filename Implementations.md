@@ -16,5 +16,5 @@
 
 # Other Implementation Activities 
 
-   - [KA3](https://www.iais.fraunhofer.de/de/forschung/bereiche/multimedia-pattern-recognition/forschungsprojekte/KA3.html) Audio-Visual Archive hosted at University of Cologne
+   - [KA3](https://www.iais.fraunhofer.de/de/forschung/bereiche/multimedia-pattern-recognition/forschungsprojekte/KA3.html) Audio-Visual Archive hosted at University of Cologne - _broken-link_
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney

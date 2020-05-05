@@ -9,6 +9,7 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 * Andrew Woods (DuraSpace)
 
 # Meeting Agendas and Minutes
+* [2020-05-05](https://github.com/OCFL/spec/wiki/2020.05.05-Editors-Meeting)
 * [2020-04-21](https://github.com/OCFL/spec/wiki/2020.04.21-Editors-Meeting)
 * [2020-04-07](https://github.com/OCFL/spec/wiki/2020.04.07-Editors-Meeting)
 * [2020-03-31](https://github.com/OCFL/spec/wiki/2020.03.31-Editors-Meeting)

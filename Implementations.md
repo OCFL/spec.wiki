@@ -7,6 +7,7 @@
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [OCFL-js](https://github.com/uts-eresearch/ocfl-js) (Javascript, Mike Lynch)
       - [OCFL-nginx](https://github.com/UTS-eResearch/ocfl-nginx) (Javascript, Mike Lynch)
+   - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
 
 # Validators
 
@@ -18,5 +19,3 @@
 
    - [KA3](https://ka3.uni-koeln.de/) Audio-Visual Archive hosted at University of Cologne
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney
-   - [Brown University, HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
-

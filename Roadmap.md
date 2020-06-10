@@ -13,8 +13,8 @@
 
 ## Release 1.0
 In addition to resolving issues / comments raised through community review, we are prescribing the following requirements be met before releasing 1.0:
-   - [ ] Version 1.0 validator
-   - [ ] Test suite
-   - [ ] Fixture objects
+   - [x] [Version 1.0 validator](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py)
+   - [x] [Test suite](https://github.com/zimeon/ocfl-py/tree/master/tests)
+   - [x] [Fixture objects](https://github.com/OCFL/fixtures)
    - [X] Two institutions committed to backing the initiative
 

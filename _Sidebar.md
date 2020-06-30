@@ -13,3 +13,4 @@ Reference
 1. [Validator Codes](https://github.com/OCFL/spec/wiki/OCFL-Validator-Codes)
 1. [Implementations](https://github.com/OCFL/spec/wiki/Implementations)
 1. [Abstract Client API](https://github.com/OCFL/spec/wiki/OCFL-Abstract-Client-API)
+1. [Related Reading](https://github.com/OCFL/spec/wiki/Related-Reading)

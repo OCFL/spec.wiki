@@ -11,6 +11,8 @@
    - [X] Experimental [validation tool](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py)
    - [X] Determine other groups /communities from which to seek input
 
+# 2020
+
 ## Release 1.0
 In addition to resolving issues / comments raised through community review, we are prescribing the following requirements be met before releasing 1.0:
    - [x] [Version 1.0 validator](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py)

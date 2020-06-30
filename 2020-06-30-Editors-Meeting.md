@@ -20,7 +20,6 @@ See invite
    1. Open PRs
    1. Open Issues
 1. Extensions
-   1. [PR #10](https://github.com/OCFL/extensions/pull/10) - we can close without merging yes?
    1. Open PRs
       * https://github.com/OCFL/extensions/pull/13
    1. Open Issues

@@ -12,7 +12,6 @@
 # Validators
 
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
-   - [validator](https://github.com/OCFL/validator) (Go, Andrew Hankinson)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)
 
 # Other Implementation Activities 

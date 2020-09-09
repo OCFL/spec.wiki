@@ -15,6 +15,7 @@ Community meetings take place on the second Wednesday of every month.
 - Even months @8pm ET.
 - Odd months @11am ET.
 
+* [2020-09-09](https://github.com/OCFL/spec/wiki/2020.09.09-Community-Meeting)
 * [2020-07-08](https://github.com/OCFL/spec/wiki/2020.07.08-Community-Meeting)
 * [2020-06-10](https://github.com/OCFL/spec/wiki/2020.06.10-Community-Meeting)
 * [2020-05-13](https://github.com/OCFL/spec/wiki/2020.05.13-Community-Meeting)

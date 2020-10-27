@@ -14,3 +14,4 @@ Here is a list of readings for other work related to OCFL:
 1. [Experiences with S3-like object store](http://mail.asis.org/pipermail/pasig-discuss/2017-November/thread.html)
 1. [Preservation Storage Criteria Document](https://docs.google.com/document/d/1CEkcWskAbph0gQ4ATK_SWYw-6-8zBxnGFfqZiwtfpEI/edit) 
 1. [UNT Repository Filesystem Layout](https://docs.google.com/presentation/d/1-8Fl02PQs-ID32U_Wb3_ejrXYm6sU29j56ALvuRSiHc/edit?usp=sharing)
+1. [US NIST Multibag Profile of Bagit](https://github.com/usnistgov/multibag-py/blob/master/docs/multibag-profile-spec.md), also described in [The BagIt Packaging Standard for Interoperability and Preservation](http://www.aspbooks.org/a/volumes/article_details/?paper_id=39243) 

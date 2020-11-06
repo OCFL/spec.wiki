@@ -6,4 +6,4 @@ approaches](http://ipres2019.org/static/pdf/iPres2019_paper_45.pdf). Neil Jeffer
 
 ## Presentations
 
-  * ...
+  * [Oxford Common File Layout (OCFL)](https://www.slideshare.net/simeonwarner/ocfl-samcon-2018). Rosalyn Metz and Simeon Warner. _Samvera Connect 2018_

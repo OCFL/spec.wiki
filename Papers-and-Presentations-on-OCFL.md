@@ -1,7 +1,8 @@
 ## Papers
 
   * [Aligning the EARK4ALL Archival Information Package and Oxford Common File Layout Specifications: Complementary rather than competing
-approaches](http://ipres2019.org/static/pdf/iPres2019_paper_45.pdf). Neil Jefferies, Karin Bredenberg and Angela Dappert. _iPres 2019_
+approaches](http://ipres2019.org/static/pdf/iPres2019_paper_45.pdf). Neil Jefferies, Karin Bredenberg and Angela Dappert. _Proceedings, iPres 2019_
+  * [The Oxford Common File Layout: A Common Approach to Digital Preservation](https://doi.org/10.3390/publications7020039). Andrew Hankinson, Donald Brower, Neil Jefferies, Rosalyn Metz, Julian Morley, Simeon Warner and Andrew Woods. _MDPI Publications, Selected Papers from Open Repositories 2018_ 
 
 ## Presentations
 

@@ -12,7 +12,7 @@ The OCFL initiative comes from a broader community need for recommendations and 
 
 # Meetings
 Community meetings take place on the second Wednesday of every month.
-- Even months @8pm ET.
+- Even months @6pm ET.
 - Odd months @11am ET.
 
 * [2020-11-11](https://github.com/OCFL/spec/wiki/2020.11.11-Community-Meeting)

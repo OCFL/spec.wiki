@@ -18,4 +18,4 @@
 
    - [KA3](https://ka3.uni-koeln.de/) Audio-Visual Archive hosted at University of Cologne
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney
-   - [Fedora (version 6.0)](https://github.com/fcrepo4/fcrepo4)
+   - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo)

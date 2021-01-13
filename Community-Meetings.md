@@ -1,14 +1,8 @@
 The OCFL initiative comes from a broader community need for recommendations and practices for preservation-focused file layout. This effort relies on community input via [use cases](https://github.com/OCFL/Use-Cases) and discussion.
 
 # Call-in Details
-* https://lyrasis.zoom.us/my/vivo1
-   - or Telephone:
-      - US: +1 669 900 6833 or +1 646 876 9923
-      - Canada: +1 647 558 0588
-      - Australia: +61 (0) 2 8015 2088
-      - United Kingdom: +44 (0) 20 3695 0088
-      - Meeting ID: 812 835 3771
-      - International numbers available: https://zoom.us/u/MO73B
+* https://lyrasis.zoom.us/my/vivo1?pwd=a2Q3RUVKVkN2dkNHV3FUaFRtLzhGdz09
+   - Passcode: 351860
 
 # Meetings
 Community meetings take place on the second Wednesday of every month.

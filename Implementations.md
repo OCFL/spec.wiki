@@ -8,6 +8,7 @@
    - [OCFL-js](https://github.com/uts-eresearch/ocfl-js) (Javascript, Mike Lynch)
       - [OCFL-nginx](https://github.com/UTS-eResearch/ocfl-nginx) (Javascript, Mike Lynch)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
+   - [OCFL Java HTTP](https://github.com/Brown-University-Library/ocfl-java-http) over an OCFL repository (Java, Ben Cail)
 
 # Validators
 

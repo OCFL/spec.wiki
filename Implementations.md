@@ -3,7 +3,7 @@
    - [KA3](https://ka3.uni-koeln.de/) Audio-Visual Archive hosted at University of Cologne (see documentation of [File System Structure](https://ka3.uni-koeln.de/doc/fileSystemStructure))
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney
    - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo)
-   - [InvenioRDM](https://inveniosoftware.org/products/rdm/roadmap/) has OCFL on its 2021 roadmap
+   - [InvenioRDM](https://inveniosoftware.org/products/rdm/) has OCFL on its [2021 roadmap](https://inveniosoftware.org/products/rdm/roadmap/)
 
 # Clients
 

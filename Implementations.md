@@ -4,6 +4,7 @@
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney
    - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo), see documentation of [Fedora OCFL Object Structure](https://wiki.lyrasis.org/display/FEDORA6x/Fedora+OCFL+Object+Structure)
    - [InvenioRDM](https://inveniosoftware.org/products/rdm/) has OCFL on its [2021 roadmap](https://inveniosoftware.org/products/rdm/roadmap/)
+   - [University of Wisconsin - Madison](https://digital.library.wisc.edu) is working on implementing a digital preservation system based on OCFL
 
 # Clients
 

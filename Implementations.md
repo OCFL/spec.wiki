@@ -8,16 +8,17 @@
 
 # Clients
 
+   - [OCFL Java HTTP](https://github.com/Brown-University-Library/ocfl-java-http) over an OCFL repository (Java, Ben Cail)
+   - [OCFL-Java](https://github.com/UW-Madison-Library/ocfl-java) (Peter Winckles)
+   - [rocfl](https://github.com/pwinckles/rocfl/) (Rust, Peter Winckles)
+   - [OCFL-js](https://github.com/uts-eresearch/ocfl-js) (Javascript, Mike Lynch)
+   - [oni-express](https://github.com/UTS-eResearch/oni-express) (A Solr-backed search for an OCFL repository containing RO-Crate datasets)
    - [OCFL](https://github.com/birkland/ocfl) (Go, Aaron Birkland)
    - [OCFL library for Go](https://github.com/srerickson/floc) (Go, Seth Erickson)
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
-   - [OCFL-Java](https://github.com/UW-Madison-Library/ocfl-java) (Peter Winckles)
-   - [rocfl](https://github.com/pwinckles/rocfl/) (Rust, Peter Winckles)
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
-   - [OCFL-js](https://github.com/uts-eresearch/ocfl-js) (Javascript, Mike Lynch)
-   - [oni-express](https://github.com/UTS-eResearch/oni-express) (A Solr-backed search for an OCFL repository containing RO-Crate datasets)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
-   - [OCFL Java HTTP](https://github.com/Brown-University-Library/ocfl-java-http) over an OCFL repository (Java, Ben Cail)
+
 
 # Validators
 

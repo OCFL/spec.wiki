@@ -1,8 +1,7 @@
 The OCFL initiative comes from a broader community need for recommendations and practices for preservation-focused file layout. This effort relies on community input via [use cases](https://github.com/OCFL/Use-Cases) and discussion.
 
 # Call-in Details
-* https://lyrasis.zoom.us/my/vivo1?pwd=a2Q3RUVKVkN2dkNHV3FUaFRtLzhGdz09
-   - Passcode: 351860
+* https://emory.zoom.us/j/97677851975?pwd=NzN5ZlVac2hMNWlxcEN4Rm5rMUdEZz09
 
 # Meetings
 Community meetings take place on the second Wednesday of every month.

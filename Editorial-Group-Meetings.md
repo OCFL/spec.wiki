@@ -5,7 +5,7 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 * Rosalyn Metz (Emory)
 * Julian Morley (Stanford)
 * Simeon Warner (Cornell)
-* Andrew Woods (DuraSpace)
+* Andrew Woods (Harvard)
 
 # Emeritus Members
 * Andrew Hankinson (Bodleian Libraries)

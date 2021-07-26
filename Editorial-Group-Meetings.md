@@ -12,6 +12,7 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 
 # Meeting Agendas and Minutes
 
+* [2021-07-27](https://github.com/OCFL/spec/wiki/2021.07.27-Editors-Meeting)
 * [2021-07-13](https://github.com/OCFL/spec/wiki/2021.07.13-Editors-Meeting)
 * [2021-06-15](https://github.com/OCFL/spec/wiki/2021.06.15-Editors-Meeting)
 * [2021-05-18](https://github.com/OCFL/spec/wiki/2021.05.18-Editors-Meeting)

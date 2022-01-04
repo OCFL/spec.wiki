@@ -18,7 +18,7 @@
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
-   - [OCFL Core](https://github.com/inveniosoftware/ocflcore) Python libraries used by Invenio (Python, Lars Holm Nielsen) [OCFL Core Docs](https://ocflcore.readthedocs.io/en/latest/)
+   - [OCFL Core](https://github.com/inveniosoftware/ocflcore) Python libraries used by Invenio (Python, CERN/Data Futures) [OCFL Core Docs](https://ocflcore.readthedocs.io/en/latest/)
 
 
 # Validators

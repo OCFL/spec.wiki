@@ -25,6 +25,7 @@
 
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)
+   - [rocfl](https://github.com/pwinckles/rocfl/) (Rust, Peter Winckles)
  
 
 

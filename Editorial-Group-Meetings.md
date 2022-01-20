@@ -11,7 +11,8 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 * Andrew Hankinson (Bodleian Libraries)
 
 # Meeting Agendas and Minutes
-
+* [2021-01-20](https://github.com/OCFL/spec/wiki/2021.01.20-Editors-Meeting)
+* [2021-11-30](https://github.com/OCFL/spec/wiki/2021.11.30-Editors-Meeting)
 * [2021-11-30](https://github.com/OCFL/spec/wiki/2021.11.30-Editors-Meeting)
 * [2021-11-16](https://github.com/OCFL/spec/wiki/2021.11.16-Editors-Meeting)
 * [2021-11-03](https://github.com/OCFL/spec/wiki/2021.11.03-Editors-Meeting)

@@ -20,11 +20,11 @@ In addition to resolving issues / comments raised through community review, we a
    - [x] [Fixture objects](https://github.com/OCFL/fixtures)
    - [X] Two institutions committed to backing the initiative
 
-# 2021
+# 2022
 
 ## Release 1.1
 
-# 2022
+# 2024
 
 ## Release 2.0
 

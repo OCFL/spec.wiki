@@ -5,6 +5,7 @@
    - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo), see documentation of [Fedora OCFL Object Structure](https://wiki.lyrasis.org/display/FEDORA6x/Fedora+OCFL+Object+Structure)
    - [InvenioRDM](https://inveniosoftware.org/products/rdm/) is completing OCFL implementation (https://inveniosoftware.org/products/rdm/roadmap/)
    - [University of Wisconsin - Madison](https://digital.library.wisc.edu) is working on implementing a digital preservation system based on OCFL
+   - [Harvard University] has implemented a preservation system that relies on an OCFL, S3-based storage layer 
 
 # Clients
 

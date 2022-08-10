@@ -5,7 +5,7 @@ The OCFL initiative comes from a broader community need for recommendations and 
 
 # Meetings
 Community meetings take place on the second Wednesday of every month.
-- Even months @6pm ET.
+- Even months @10am AET.
 - Odd months @11am ET.
 
 * [2022-07-20](https://github.com/OCFL/spec/wiki/2022.07.20-OCFL-Java-Community-Meeting) (special OCFL Java Meeting)

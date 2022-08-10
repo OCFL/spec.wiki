@@ -16,7 +16,8 @@
    - [ocfl-js](https://github.com/CoEDL/ocfl-js) (Javascript, Marco La Rosa)
    - [oni-express](https://github.com/UTS-eResearch/oni-express) (A Solr-backed search for an OCFL repository containing RO-Crate datasets)
    - [OCFL](https://github.com/birkland/ocfl) (Go, Aaron Birkland)
-   - [OCFL library for Go](https://github.com/srerickson/floc) (Go, Seth Erickson)
+   - [OCFL library for Go](https://github.com/srerickson/ocfl) (Go, Seth Erickson)
+   - [ocfl-index](https://github.com/srerickson/ocflindex) (OCFL storage root indexer, Seth Erickson)
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
@@ -28,6 +29,8 @@
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)
    - [rocfl](https://github.com/pwinckles/rocfl/) (Rust, Peter Winckles)
+   - [gocfl](https://github.com/srerickson/ocfl/tree/main/cmd/gocfl) (Go, Seth Erickson)
+
  
 
 

@@ -17,7 +17,7 @@
    - [oni-express](https://github.com/UTS-eResearch/oni-express) (A Solr-backed search for an OCFL repository containing RO-Crate datasets)
    - [OCFL](https://github.com/birkland/ocfl) (Go, Aaron Birkland)
    - [OCFL library for Go](https://github.com/srerickson/ocfl) (Go, Seth Erickson)
-   - [ocfl-index](https://github.com/srerickson/ocflindex) (OCFL storage root indexer, Seth Erickson)
+   - [ocfl-index](https://github.com/srerickson/ocfl-index) (OCFL storage root indexer, Seth Erickson)
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
    - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)

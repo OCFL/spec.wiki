@@ -4,6 +4,7 @@
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney, using OCFL as part of the [Arkisto platform](https://arkisto-platform.github.io/) for research data preservation
    - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo), see documentation of [Fedora OCFL Object Structure](https://wiki.lyrasis.org/display/FEDORA6x/Fedora+OCFL+Object+Structure)
    - [InvenioRDM](https://inveniosoftware.org/products/rdm/) is completing OCFL implementation (https://inveniosoftware.org/products/rdm/roadmap/)
+      - Development [notes](https://codimd.data-futures.org/s/KoHeqGpe0#)
    - [University of Wisconsin - Madison](https://digital.library.wisc.edu) is working on implementing a digital preservation system based on OCFL
    - [Harvard University](https://preservation.library.harvard.edu/digital-preservation-repository) has implemented a preservation system that relies on an OCFL, S3-based storage layer 
 

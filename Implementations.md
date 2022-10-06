@@ -1,3 +1,5 @@
+_Please open an [issue in the spec](https://github.com/OCFL/spec/issues) if there is anything on this list that should be updated_
+
 # Systems Implementing OCFL
 
    - [KA3](https://ka3.uni-koeln.de/) Audio-Visual Archive hosted at University of Cologne, see documentation of [File System Structure](https://ka3.uni-koeln.de/doc/fileSystemStructure)
@@ -8,10 +10,17 @@
    - [University of Wisconsin - Madison](https://digital.library.wisc.edu) is working on implementing a digital preservation system based on OCFL
    - [Harvard University](https://preservation.library.harvard.edu/digital-preservation-repository) has implemented a preservation system that relies on an OCFL, S3-based storage layer 
 
-# Clients
+# Code Libraries, Validators, and Other Tools
 
-   - [OCFL Java HTTP](https://github.com/Brown-University-Library/ocfl-java-http) over an OCFL repository (Java, Ben Cail)
-   - [OCFL-Java](https://github.com/UW-Madison-Library/ocfl-java) (Peter Winckles)
+## Production
+   - [OCFL-Java](https://github.com/UW-Madison-Library/ocfl-java) (Java, Peter Winckles)
+     - Used by UW Madison, Fedora, and Harvard 
+   - [OCFL Core](https://github.com/inveniosoftware/ocflcore) (Python, CERN/Data Futures) [OCFL Core Docs](https://ocflcore.readthedocs.io/en/latest/)
+     - Used by InvenioRDM
+
+
+## Other
+   - [OCFL Java HTTP](https://github.com/Brown-University-Library/ocfl-java-http) HTTP over an OCFL repository (Java, Ben Cail)
    - [rocfl](https://github.com/pwinckles/rocfl/) (Rust, Peter Winckles)
    - [OCFL-js](https://github.com/uts-eresearch/ocfl-js) (Javascript, Mike Lynch)
    - [ocfl-js](https://github.com/CoEDL/ocfl-js) (Javascript, Marco La Rosa)
@@ -20,16 +29,8 @@
    - [OCFL library for Go](https://github.com/srerickson/ocfl) (Go, Seth Erickson)
    - [ocfl-index](https://github.com/srerickson/ocfl-index) (OCFL storage root indexer, Seth Erickson)
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
-   - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
-   - [OCFL Core](https://github.com/inveniosoftware/ocflcore) Python libraries used by Invenio (Python, CERN/Data Futures) [OCFL Core Docs](https://ocflcore.readthedocs.io/en/latest/)
-
-
-# Validators
-
-   - [OCFL-Tools](https://github.com/sul-dlss-labs/OCFL-Tools) (Ruby, Julian Morley)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)
-   - [rocfl](https://github.com/pwinckles/rocfl/) (Rust, Peter Winckles)
    - [gocfl](https://github.com/srerickson/ocfl/tree/main/cmd/gocfl) (Go, Seth Erickson)
 
  

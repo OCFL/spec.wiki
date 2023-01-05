@@ -7,7 +7,7 @@ approaches](http://ipres2019.org/static/pdf/iPres2019_paper_45.pdf). Neil Jeffer
 ## Presentations
 
   * [A New Storage Paradigm for Sustainable Digital Stewardship](https://docs.google.com/presentation/d/12c1ihxcHQ1ztasdjui4iUiwmmfn1c8bVy-FgFcV4ofM/edit?usp=sharing). Andrew Woods, Harvard University. _CNI 2022-12, Washington, D.C._
-  * [OCFL: A Shared Approach to Preservation Persistence](https://www.slideshare.net/simeonwarner/ocfl-a-shared-approach-to-preservation-persistence). Simeon Warner, Cornell University. _A lightning talk at CNI 2022-12, Washington, D.C._
+  * [OCFL: A Shared Approach to Preservation Persistence](https://www.cni.org/topics/digital-preservation/oxford-common-file-layout-a-storage-foundation-for-digital-preservation-systems). Simeon Warner, Cornell University. _A lightning talk at CNI 2022-12, Washington, D.C._ \[[slides](https://www.slideshare.net/simeonwarner/ocfl-a-shared-approach-to-preservation-persistence)]
   * [OCFL: A Storage Foundation for Digital Preservation Systems](https://docs.google.com/presentation/d/10YxnogItDhVkp8G_ZhqHLBsQ87gEx7NzaBku8V_Nvhw/edit?usp=sharing). Simeon Warner | Andrew Woods. _DigiPres 2022-10, Baltimore, MA, USA_
   * [Fedora 6.0: Features & the OCFL](https://docs.google.com/presentation/d/15Ilo1REHdk6xK7iMd4Gk1bMxEs9lLG8sDHS51JqvIEc/edit?usp=share_link). Arran Griffith, Fedora Program. _DigiPres 2022-10, Baltimore, MA, USA_
   * [Implementation of a Research Data Repository using the Oxford Common File Layout standard at the University of Technology Sydney](https://eresearch.uts.edu.au/2019/07/01/OCLF.htm). Michael Lynch and Peter Sefton. _Open Repositories 2019_

@@ -32,6 +32,7 @@ _Please open an [issue in the spec](https://github.com/OCFL/spec/issues) if ther
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)
+   - [gocfl](https://github.com/je4/gocfl) (Go, Jürgen Enge)
 
 
  

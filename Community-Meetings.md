@@ -4,7 +4,7 @@ The OCFL initiative comes from a broader community need for recommendations and 
 * [Zoom](https://harvard.zoom.us/my/aawoods?pwd=dWs0c3AvVWVSdEE2SHBGMFpQOUJVQT09)
 
 # Meetings
-Community meetings take place on the second Wednesday of every month.
+Community meetings take place on the second Wednesday (Eastern Time) of every month.
 - Even months @10am AET.
 - Odd months @11am ET.
 

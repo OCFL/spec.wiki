@@ -8,7 +8,7 @@ Community meetings take place on the second Wednesday (US Eastern Timezone) of e
 - Even months @10am AET.
 - Odd months @11am ET.
 
-* [2023-06-14 - at Open Repositories](https://github.com/OCFL/spec/wiki/2023.06.14-Community-Meeting)
+* ~2023-06-14~ (cancelled because of Open Repositories)
 * [2023-05-10](https://github.com/OCFL/spec/wiki/2023.05.10-Community-Meeting)
 * 2023-04-13 (cancelled)
 * [2023-03-08](https://github.com/OCFL/spec/wiki/2023.03.08-Community-Meeting)

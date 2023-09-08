@@ -25,9 +25,8 @@ _Please open an [issue in the spec](https://github.com/OCFL/spec/issues) if ther
    - [ocfl-js](https://github.com/Language-Research-Technology/ocfl-js) (Javascript, Univ of Queensland)
    - [oni-express](https://github.com/UTS-eResearch/oni-express) (A Solr-backed search for an OCFL repository containing RO-Crate datasets)
    - [OCFL](https://github.com/birkland/ocfl) (Go, Aaron Birkland)
-   - [OCFL library for Go](https://github.com/srerickson/ocfl) (Go, Seth Erickson)
-     - includes [gocfl](https://github.com/srerickson/ocfl/tree/main/cmd/gocfl) which is a validator (Go, Seth Erickson)
-   - [ocfl-index](https://github.com/srerickson/ocfl-index) OCFL storage root indexer (Go, Seth Erickson)
+   - [ocfl-go](https://github.com/srerickson/ocfl-go) (Go, Seth Erickson, University of California, Santa Barbara)
+     - [ocfl-index](https://github.com/srerickson/ocfl-index) storage root indexer based on ocfl-go.
    - [OCFL implementation in Python](https://github.com/zimeon/ocfl-py) (Python, Simeon Warner)
    - [OCFL HTTP service](https://github.com/bcail/ocfl-http) over an OCFL repository (Clojure, Ben Cail)
    - [ocfl-validate](https://github.com/zimeon/ocfl-py/blob/master/ocfl-validate.py) (Python, Simeon Warner)

@@ -20,11 +20,16 @@ In addition to resolving issues / comments raised through community review, we a
    - [x] [Fixture objects](https://github.com/OCFL/fixtures)
    - [X] Two institutions committed to backing the initiative
 
+Version 1.0 of the OCFL was release on 07 July 2020
+
 # 2022
 
 ## Release 1.1
+The focus of this revision is correction and clarification based on implementation experience and community feedback. Version 1.1 is backwards compatible with version 1.0.
+
+Version 1.1 of the OCFL was release on 07 October 2022
 
 # 2024
 
 ## Release 2.0
-
+The OCFL Editors are now beginning to consider additional use cases and revisions that will lead to version 2.0 of the specification. More information can be found in the News section of our website.

@@ -12,7 +12,7 @@ The OCFL Editorial Group is responsible for drafting the [OCFL specification](ht
 
 # Meeting Agendas and Minutes
 * [2025-09-17 through 19](https://github.com/OCFL/spec/wiki/2024.09.17.19-Editors-Meeting) (Face to face Ghent)
-* [2024-06-17](https://github.com/OCFL/spec/wiki/2024.06.17-Editors-Meeting)
+* [2024-06-20](https://github.com/OCFL/spec/wiki/2024.06.20-Editors-Meeting)
 * ~2024-06-06~
 * [2024-05-23](https://github.com/OCFL/spec/wiki/2024.05.23-Editors-Meeting)
 * [2024-05-09](https://github.com/OCFL/spec/wiki/2024.05.09-Editors-Meeting)

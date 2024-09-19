@@ -9,6 +9,7 @@ _Please open an [issue in the spec](https://github.com/OCFL/spec/issues) if ther
       - Development [notes](https://codimd.data-futures.org/s/KoHeqGpe0#)
    - [University of Wisconsin - Madison](https://digital.library.wisc.edu) is working on implementing a digital preservation system based on OCFL
    - [Harvard University](https://preservation.library.harvard.edu/digital-preservation-repository) has implemented a preservation system that relies on an OCFL, S3-based storage layer 
+   - [The National Archives]( https://www.nationalarchives.gov.uk/), UK have implemented OCFL as vendor-neutral a [custodial copy repository](https://zenodo.org/records/13647420). It is implemented in Scala and all code is available on [github](https://github.com/nationalarchives/dr2-custodial-copy)
 
 # Code Libraries, Validators, and Other Tools
 

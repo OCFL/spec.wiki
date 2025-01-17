@@ -1,7 +1,7 @@
 The OCFL initiative comes from a broader community need for recommendations and practices for preservation-focused file layout. This effort relies on community input via [use cases](https://github.com/OCFL/Use-Cases) and discussion.
 
 # Call-in Details
-* [Zoom](https://harvard.zoom.us/my/aawoods?pwd=dWs0c3AvVWVSdEE2SHBGMFpQOUJVQT09)
+* [Zoom](https://emory.zoom.us/j/98034472848?pwd=U6eMrOyE58EecHBdTUoufGAahDqT3q.1)
 
 # Meetings
 Community meetings take place on the second Wednesday (US Eastern Timezone) of every month.

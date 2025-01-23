@@ -1,12 +1,11 @@
 The OCFL initiative comes from a broader community need for recommendations and practices for preservation-focused file layout. This effort relies on community input via [use cases](https://github.com/OCFL/Use-Cases) and discussion.
 
-# Call-in Details
-* [Zoom](https://emory.zoom.us/j/98034472848?pwd=U6eMrOyE58EecHBdTUoufGAahDqT3q.1)
-
 # Meetings
-Community meetings take place on the second Wednesday (US Eastern Timezone) of every month.
-- Even months @10am AET.
-- Odd months @11am ET.
+Community meetings take place every month and we alternate times to be inclusive of users in Asia and Europe/the Americas/Africa.
+- **Even months:** Occurs the second Thursday effective Feb 9, 2023 from 10 AM to 11 AM AET
+- **Odd months:** Occurs the third Thursday effective Jan 16, 2025 from 12:00 PM to 1:00 PM ET
+
+Agendas are listed below and include the call in details.
 
 * [2025-01-16](https://github.com/OCFL/spec/wiki/2025.01.16-Community-Meeting)
 * [2024-12-11](https://github.com/OCFL/spec/wiki/2024.12.11-Community-Meeting)

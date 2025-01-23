@@ -2,8 +2,8 @@ The OCFL initiative comes from a broader community need for recommendations and 
 
 # Meetings
 Community meetings take place every month and we alternate times to be inclusive of users in Asia and Europe/the Americas/Africa.
-- **Even months:** Occurs the second Thursday effective Feb 9, 2023 from 10 AM to 11 AM AET
-- **Odd months:** Occurs the third Thursday effective Jan 16, 2025 from 12:00 PM to 1:00 PM ET
+- **Even months:** Occurs the second Thursday from 10:00 AM to 11:00 AM AET
+- **Odd months:** Occurs the third Thursday from 12:00 PM to 1:00 PM ET
 
 Agendas are listed below and include the call in details.
 

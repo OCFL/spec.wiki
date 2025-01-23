@@ -1,7 +1,7 @@
 The OCFL initiative comes from a broader community need for recommendations and practices for preservation-focused file layout. This effort relies on community input via [use cases](https://github.com/OCFL/Use-Cases) and discussion.
 
 # Meetings
-Community meetings take place every month and we alternate times to be inclusive of users in Asia and Europe/the Americas/Africa.
+Community meetings take place every month and we alternate times to be inclusive of users in Asia/Australia and Europe/the Americas/Africa.
 - **Even months:** Occurs the second Thursday from 10:00 AM to 11:00 AM AET
 - **Odd months:** Occurs the third Thursday from 12:00 PM to 1:00 PM ET
 

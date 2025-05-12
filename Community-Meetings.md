@@ -7,6 +7,7 @@ Community meetings take place every month and we alternate times to be inclusive
 
 Agendas are listed below and include the call-in details.
 
+* [2025-05-15](https://github.com/OCFL/spec/wiki/2025.05.15-Community-Meeting)
 * [2025-03-20](https://github.com/OCFL/spec/wiki/2025.03.20-Community-Meeting)
 * [2025-02-12](https://github.com/OCFL/spec/wiki/2025.02.12-Community-Meeting)
 * [2025-01-16](https://github.com/OCFL/spec/wiki/2025.01.16-Community-Meeting)

@@ -4,7 +4,7 @@ _Please open an [issue in the spec](https://github.com/OCFL/spec/issues) if ther
 
    - [KA3](https://ka3.uni-koeln.de/) Audio-Visual Archive hosted at University of Cologne, see documentation of [File System Structure](https://ka3.uni-koeln.de/doc/fileSystemStructure)
    - [UTS eResearch Repository](https://eresearch.uts.edu.au/) Repository development at University of Technology Sydney, using OCFL as part of the [Arkisto platform](https://arkisto-platform.github.io/) for research data preservation
-   - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo), see documentation of [Fedora OCFL Object Structure](https://wiki.lyrasis.org/display/FEDORA6x/Fedora+OCFL+Object+Structure)
+   - [Fedora (version 6.0)](https://github.com/fcrepo/fcrepo), see documentation of [Fedora OCFL Object Structure](https://wiki.lyrasis.org/display/FEDORA6x/Fedora+OCFL+Object+Structure) and see [Fedora Implementations](https://fedorarepository.org/fedora-users/) (all sites using Fedora 6.x and above are using OCFL)
    - [InvenioRDM](https://inveniosoftware.org/products/rdm/) is completing OCFL implementation (https://inveniosoftware.org/products/rdm/roadmap/)
       - Development [notes](https://codimd.data-futures.org/s/KoHeqGpe0#)
    - [University of Wisconsin - Madison](https://digital.library.wisc.edu) is working on implementing a digital preservation system based on OCFL
